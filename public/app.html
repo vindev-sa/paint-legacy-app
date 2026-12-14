@@ -26,9 +26,9 @@
   </main>
 
   <section class="settings_icon_container" id="settingsIcon">
-	<span>
-		<img src="/icons/gear-fill.svg" class="settings_icon" alt="Ícone configurações">
-	</span>
+	 <svg class="settings_icon" width="32" height="32">
+	 	<use href="/icons/icons.svg#icon-settings"></use>
+	 </svg>
   </section>
 
   <section class="modal_container" id="modalContainer">
@@ -41,19 +41,25 @@
 			<div class="controls">
 				<label for="toggleGridCheckbox" class="controls__label">
 					<span>Grade</span>
-					<span class="icon controls__toggle material-symbols-rounded" id="gridLabel">toggle_on</span>
+					<svg class="icon" width="24px" height="24px">
+						<use href="/icons/icons.svg#icon-settins"></use>
+					</svg>
 					<input type="checkbox" class="controls__input" id="toggleGridCheckbox" checked>
 				</label>
 				
 				<label for="toggleUI" class="controls__label">
 					<span>Metadata</span>
-					<span class="icon controls__toggle material-symbols-rounded" id="uiLabel">toggle_on</span>
+					<span class="icon" id="uiLabel">
+						<img src="/icons/toggle_on.svg" alt="Botão mostrar Metadata" srcset="">
+					</span>
 					<input type="checkbox" class="controls__input" id="toggleUI" checked>
 				</label>
 				
 				<label for="toggleBg" class="controls__label">
 					<span>Fundo</span>
-					<span class="icon controls__toggle material-symbols-rounded" id="bgLabel">toggle_on</span>
+					<span class="icon" id="bgLabel">
+						<img src="/icons/toggle_on.svg" alt="Botão mostrar fundo" srcset="">
+					</span>
 					<input type="checkbox" class="controls__input" id="toggleBg" checked>
 				</label>
 			</div>
