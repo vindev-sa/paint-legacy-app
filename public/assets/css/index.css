@@ -17,10 +17,6 @@ body {
   z-index: 99;
 } */
 
-header {
-  /* bottom: 10px; */
-}
-
 .splash-screen {
   position: absolute;
   left: 0;
