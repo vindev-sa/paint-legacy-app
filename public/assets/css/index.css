@@ -11,12 +11,6 @@ body {
   overscroll-behavior-x: contain;
 }
 
-/* section {
-  padding: 10px;
-  position: absolute;
-  z-index: 99;
-} */
-
 .splash-screen {
   position: absolute;
   left: 0;
@@ -53,9 +47,16 @@ body {
 
 .settings_icon_container {
   position: absolute;
+  color: #555;
+  display: grid;
+  place-items: center;
   top: 15px;
   right: 15px;
   z-index: 999;
+}
+
+.settings_icon {
+  fill: currentColor;
 }
 
 .modal_container {
@@ -64,7 +65,7 @@ body {
   height: 100%;
   width: 100%;
   background-color: rgba(0,0,0,0.6);
-  display: none;
+  display: grid;
   place-items: center;
   z-index: 999;
 }
@@ -98,12 +99,6 @@ body {
 
 .modal_close {
   font-size: x-large;
-}
-
-.icon {
-  box-sizing: border-box;
-  padding: 0%;
-  margin: 0%;
 }
 
 .controls {
