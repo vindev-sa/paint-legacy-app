@@ -12,5 +12,8 @@
     "draw"
   ],
   "author": "Alvaro Alves",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
