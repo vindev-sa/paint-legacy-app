@@ -55,10 +55,14 @@ header {
 }
 .layers__touch-area { z-index: 7; }
 
-.settings_icon {
+.settings_icon_container {
   position: absolute;
   top: 15px;
   right: 15px;
+}
+
+.settings_icon {
+  
 }
 
 .modal_container {
