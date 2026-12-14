@@ -468,6 +468,15 @@ q("#toggleGridCheckbox").addEventListener("change", (event) => toggleLayerVisibi
 q("#toggleUI").addEventListener("change", event => toggleLayerVisibility(event, "ui", q("#uiLabel"), "toggle_on", "toggle_off", displayUI, clearLayer, uiCtx));
 q("#toggleBg").addEventListener("change", event => toggleLayerVisibility(event, "bg", q("#bgLabel"), "toggle_on", "toggle_off", drawBackground, clearLayer, bgCtx));
 
+q("#settingsIcon").addEventListener("touchstart", () => {
+  q("#modalContainer").style.display = "grid";
+});
+
+q("#modalClose").addEventListener("touchstart", () => {
+  q("#modalContainer").style.display = "none";
+});
+
+
 
 // drawSquare(gameplayCtx,  (width / 2) - 50, (height / 2) - 50, 100, 100, "blue");
 // drawLine(gameplayCtx, 10, 10, 10, 100, "red");
