@@ -59,6 +59,10 @@ body {
   fill: currentColor;
 }
 
+.toggle_on-icon {
+  fill: currentColor;
+}
+
 .modal_container {
   position: absolute;
   top: 0;
@@ -104,8 +108,7 @@ body {
 .controls {
   display: flex;
   flex-direction: column;
-  gap: 15px;
-  padding: 10px;
+  padding: 2px 15px;
 }
 
 .controls__label {
@@ -113,7 +116,11 @@ body {
   align-items: center;
   gap: 20px;
   justify-content: space-between;
-  width: 98%;
+  width: 100%;
+}
+
+.controls__label svg {
+  color: dodgerblue;
 }
 
 .controls__toggle {
