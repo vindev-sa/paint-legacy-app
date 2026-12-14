@@ -27,7 +27,7 @@ header {
   right: 0;
   top: 0;
   bottom: 0;
-  display: grid;
+  display: none;
   place-items: center;
   background-color: #fff;
   z-index: 999;
@@ -55,11 +55,18 @@ header {
 }
 .layers__touch-area { z-index: 7; }
 
+.settings_icon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
 .modal_container {
   position: absolute;
+  top: 0;
   height: 100%;
-  background-color: rgba(0,0,0,0.6);
   width: 100%;
+  background-color: rgba(0,0,0,0.6);
   display: none;
   place-items: center;
   z-index: 999;
@@ -73,7 +80,7 @@ header {
   flex-direction: column;
   justify-content: space-evenly;
   width: 250px;
-  margin: auto;
+  /* margin: auto; */
   z-index: 99;
 }
 
