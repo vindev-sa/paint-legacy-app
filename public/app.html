@@ -27,30 +27,30 @@
 
   <section class="settings_icon_container" id="settingsIcon">
 	 <svg class="settings_icon" width="32" height="32">
-	 	<use href="/icons/icons.svg#icon-settings"></use>
-	 </svg>
-  </section>
-
-  <section class="modal_container" id="modalContainer">
-	  <div class="modal settings_modal">
-		  <div class="modal_header">
-			  <span class="modal_title">Settings</span>
-			  <span class="modal_close" id="modalClose">&times;</span>
+		 <use href="/icons/icons.svg#icon-settings"></use>
+		</svg>
+	</section>
+	
+	<section class="modal_container" id="modalContainer">
+		<div class="modal settings_modal">
+			<div class="modal_header">
+				<span class="modal_title">Settings</span>
+				<span class="modal_close" id="modalClose">&times;</span>
 			</div>
 			
 			<div class="controls">
 				<label for="toggleGridCheckbox" class="controls__label">
 					<span>Grade</span>
 					<svg class="toggle_on-icon" width="48px" height="48px">
-						<use href="/icons/icons.svg#icon-toggle_on"></use>
+						<use id="gridLabel" href="/icons/icons.svg#icon-toggle_off"></use>
 					</svg>
-					<input type="checkbox" class="controls__input" id="toggleGridCheckbox" checked>
+					<input type="checkbox" class="controls__input" id="toggleGridCheckbox">
 				</label>
 				
 				<label for="toggleUI" class="controls__label">
 					<span>Metadata</span>
 					<svg class="toggle_on-icon" width="48px" height="48px">
-						<use href="/icons/icons.svg#icon-toggle_on"></use>
+						<use id="uiLabel" href="/icons/icons.svg#icon-toggle_on"></use>
 					</svg>
 					<input type="checkbox" class="controls__input" id="toggleUI" checked>
 				</label>
@@ -58,7 +58,7 @@
 				<label for="toggleBg" class="controls__label">
 					<span>Fundo</span>
 					<svg class="toggle_on-icon" width="48px" height="48px">
-						<use href="/icons/icons.svg#icon-toggle_on"></use>
+						<use id="bgLabel" href="/icons/icons.svg#icon-toggle_on"></use>
 					</svg>
 					<input type="checkbox" class="controls__input" id="toggleBg" checked>
 				</label>
