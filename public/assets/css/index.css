@@ -100,8 +100,8 @@ body {
   font-size: large;
   font-weight: 500;
   display: flex;
-  align-items: baseline;
-  gap: 5px;
+  align-items: center;
+  gap: 10px;
 }
 
 .modal_close {
