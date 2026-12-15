@@ -447,17 +447,18 @@ function initializeFunctions() {
 function toggleLayerVisibility(event, layer, toggleElement, toggleIconOn, toggleIconOff, drawFn, clearFn, clearContext) {
   if (event.target.checked) {
     drawFn();
-    toggleElement.innerText = toggleIconOn;
+    toggleElement.setAttribute('href',"/icons/icons.svg#icon-toggle_on");
     toggleElement.style.opacity = "1";
     isLayerVisible[layer] = true;
+    console.log(toggleElement)
   } else {
     clearFn(clearContext, 0, 0, width, height);
-    toggleElement.innerText = toggleIconOff;
-    toggleElement.style.opacity = ".5";
+    toggleElement.setAttribute('href',"/icons/icons.svg#icon-toggle_off");
+    toggleElement.style.opacity = ".9";
     isLayerVisible[layer] = false;
+    console.log(toggleElement)
   }
 }
-
 
 /**
  * Associaçāo dos eventos aos checkboxes.
@@ -553,10 +554,7 @@ function handleEnd(event) {
 }
 
 q("#touchAreaLayer").addEventListener("touchstart", handleStart);
-
 q("#touchAreaLayer").addEventListener("touchmove", handleMove);
-
-
 q("#touchAreaLayer").addEventListener("touchend", handleEnd);
 
 q("#touchAreaLayer").addEventListener("mousedown", handleEnd)
