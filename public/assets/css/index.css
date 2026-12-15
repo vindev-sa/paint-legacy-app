@@ -97,8 +97,9 @@ body {
 }
 
 .modal_title {
-  font-size: large;
+  font-size: 1rem;
   font-weight: 500;
+  color: #555;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -110,6 +111,7 @@ body {
 
 .controls {
   display: flex;
+  color: #888;
   flex-direction: column;
   padding: 2px 15px;
 }
