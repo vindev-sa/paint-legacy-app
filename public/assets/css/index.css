@@ -99,6 +99,9 @@ body {
 .modal_title {
   font-size: large;
   font-weight: 500;
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
 }
 
 .modal_close {
