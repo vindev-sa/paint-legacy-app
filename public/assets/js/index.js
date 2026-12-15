@@ -48,6 +48,7 @@ let r = 0;
 let thickness = 0.5;
 let is1stTouch = false;
 let is2ndTouch = false;
+let isGridVisible = false;
 let color = "dodgerblue";
 
 /**
@@ -419,7 +420,7 @@ function drawCursor(ctx, x, y, canvasW, canvasH, color = "#0f0") {
  */
  
 function initializeFunctions() {
-  draw50x10Grid();
+  isGridVisible && draw50x10Grid();
   displayUI();
   drawBackground();
 }
@@ -460,12 +461,17 @@ function toggleLayerVisibility(event, layer, toggleElement, toggleIconOn, toggle
   }
 }
 
+function toggleGridEvent(event) {
+  toggleLayerVisibility(event, "grid", q("#gridLabel"), "toggle_on", "toggle_off", draw50x10Grid, clearLayer, gridCtx)
+  isGridVisible = isGridVisible ? false : true;
+}
+
 /**
  * Associaçāo dos eventos aos checkboxes.
  * 
  * Associa o evento de marcaçāo dos checkboxes às funções de alternância de visibilidade da camada.
  */
-q("#toggleGridCheckbox").addEventListener("change", (event) => toggleLayerVisibility(event, "grid", q("#gridLabel"), "toggle_on", "toggle_off", draw50x10Grid, clearLayer, gridCtx));
+q("#toggleGridCheckbox").addEventListener("change", toggleGridEvent);
 q("#toggleUI").addEventListener("change", event => toggleLayerVisibility(event, "ui", q("#uiLabel"), "toggle_on", "toggle_off", displayUI, clearLayer, uiCtx));
 q("#toggleBg").addEventListener("change", event => toggleLayerVisibility(event, "bg", q("#bgLabel"), "toggle_on", "toggle_off", drawBackground, clearLayer, bgCtx));
 
