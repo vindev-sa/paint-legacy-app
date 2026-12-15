@@ -139,11 +139,23 @@ body {
 }
 
 .toolbar_container {
-  display: none;
+  position: absolute;
+  width: 100%;
+  bottom: 20px;
 }
 
 .toolbar {
-  height: 100px;
-  border: 1px solid #aaa;
-  border-radius: 8px;
+  width: 80%;
+  border: 1px solid #ccc;
+  background-color: #fff;
+  border-radius: 32px;
+  position: relative;
+  display: flex;
+  justify-content: space-evenly;
+  place-self: center;
+  z-index: 777;
+}
+
+.tool_item {
+  padding: 15px;
 }
