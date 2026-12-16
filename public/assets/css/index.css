@@ -58,6 +58,7 @@ header {
 .header_title {
   font-size: x-large;
   font-weight: bolder;
+  user-select: none;
 }
 
 .header_title, .header_settings {
@@ -108,6 +109,10 @@ header {
   display: flex;
   align-items: center;
   gap: 10px;
+}
+
+.modal_title_text {
+  user-select: none;
 }
 
 .modal_close {
