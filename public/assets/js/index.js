@@ -449,13 +449,11 @@ function toggleLayerVisibility(event, layer, toggleElement, toggleIconOn, toggle
   if (event.target.checked) {
     drawFn();
     toggleElement.setAttribute('href',"/icons/icons.svg#icon-toggle_on");
-    toggleElement.style.opacity = "1";
     isLayerVisible[layer] = true;
     console.log(toggleElement)
   } else {
     clearFn(clearContext, 0, 0, width, height);
     toggleElement.setAttribute('href',"/icons/icons.svg#icon-toggle_off");
-    toggleElement.style.opacity = ".9";
     isLayerVisible[layer] = false;
     console.log(toggleElement)
   }
