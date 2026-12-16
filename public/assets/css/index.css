@@ -45,14 +45,23 @@ body {
 }
 .layers__touch-area { z-index: 7; }
 
-.settings_icon_container {
+header {
   position: absolute;
+  width: 100%;
   color: #555;
-  display: grid;
-  place-items: center;
+  display: flex;
+  justify-content: space-between;
   top: 15px;
-  right: 15px;
   z-index: 888;
+}
+
+.header_title {
+  font-size: x-large;
+  font-weight: bolder;
+}
+
+.header_title, .header_settings {
+  padding: 20px;
 }
 
 .settings_icon {
@@ -158,4 +167,12 @@ body {
 
 .tool_item {
   padding: 15px;
+}
+
+.color_picker {
+  display: block;
+  background-color: dodgerblue;
+  border-radius: 50%;
+  width: 25px;
+  height: 25px;
 }
