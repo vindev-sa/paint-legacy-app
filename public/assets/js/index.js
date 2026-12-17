@@ -48,7 +48,7 @@ let r = 0;
 let thickness = 0.5;
 let is1stTouch = false;
 let is2ndTouch = false;
-let color = "dodgerblue";
+let color = "#000";
 
 const isLayerVisible = {
   grid: false,
@@ -496,6 +496,11 @@ q("#modalClose").addEventListener("touchstart", () => {
   q("#modalContainer").style.display = "none";
 });
 
+q("#colorPicker").addEventListener("input", event => {
+  let pickedColor = event.target.value;
+  q("#colorPickerDemo").style.backgroundColor = pickedColor;
+  color = pickedColor;
+});
 
 
 function drawClip() {
