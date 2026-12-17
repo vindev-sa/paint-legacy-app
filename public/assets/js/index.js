@@ -48,8 +48,13 @@ let r = 0;
 let thickness = 0.5;
 let is1stTouch = false;
 let is2ndTouch = false;
-let isGridVisible = false;
 let color = "dodgerblue";
+
+const isLayerVisible = {
+  grid: false,
+  ui: false,
+  bg: false
+}
 
 /**
  * Inicializaçāo de altura e largura de cada camada
@@ -88,6 +93,8 @@ const touchAreaCtx = q("#touchAreaLayer").getContext("2d");
 gameplayCtx.alpha = false;
 drawingCtx.alpha = false;
 cursorCtx.alpha = false;
+
+
 
 /**
  * Funçāo desenhar pixels.
@@ -420,9 +427,9 @@ function drawCursor(ctx, x, y, canvasW, canvasH, color = "#0f0") {
  */
  
 function initializeFunctions() {
-  isGridVisible && draw50x10Grid();
-  displayUI();
-  drawBackground();
+  isLayerVisible.grid && draw50x10Grid();
+  isLayerVisible.ui && displayUI();
+  isLayerVisible.bg && drawBackground();
 }
 
 
@@ -461,7 +468,17 @@ function toggleLayerVisibility(event, layer, toggleElement, toggleIconOn, toggle
 
 function toggleGridEvent(event) {
   toggleLayerVisibility(event, "grid", q("#gridLabel"), "toggle_on", "toggle_off", draw50x10Grid, clearLayer, gridCtx)
-  isGridVisible = isGridVisible ? false : true;
+  isLayerVisible.grid = isLayerVisible.grid ? true : false;
+}
+
+function toggleMetadataEvent(event) {
+  toggleLayerVisibility(event, "ui", q("#uiLabel"), "toggle_on", "toggle_off", displayUI, clearLayer, uiCtx);
+  isLayerVisible.ui = isLayerVisible.ui ? true : false;
+}
+
+function toggleBackgroundEvent(event) {
+  toggleLayerVisibility(event, "bg", q("#bgLabel"), "toggle_on", "toggle_off", drawBackground, clearLayer, bgCtx);
+  isLayerVisible.bg = isLayerVisible.bg ? true : false;
 }
 
 /**
@@ -470,8 +487,8 @@ function toggleGridEvent(event) {
  * Associa o evento de marcaçāo dos checkboxes às funções de alternância de visibilidade da camada.
  */
 q("#toggleGridCheckbox").addEventListener("change", toggleGridEvent);
-q("#toggleUI").addEventListener("change", event => toggleLayerVisibility(event, "ui", q("#uiLabel"), "toggle_on", "toggle_off", displayUI, clearLayer, uiCtx));
-q("#toggleBg").addEventListener("change", event => toggleLayerVisibility(event, "bg", q("#bgLabel"), "toggle_on", "toggle_off", drawBackground, clearLayer, bgCtx));
+q("#toggleUI").addEventListener("change", toggleMetadataEvent);
+q("#toggleBg").addEventListener("change", toggleBackgroundEvent);
 
 q("#settingsIcon").addEventListener("touchstart", () => {
   q("#modalContainer").style.display = "grid";
@@ -485,11 +502,7 @@ q("#modalClose").addEventListener("touchstart", () => {
 
 // drawSquare(gameplayCtx,  (width / 2) - 50, (height / 2) - 50, 100, 100, "blue");
 // drawLine(gameplayCtx, 10, 10, 10, 100, "red");
-const isLayerVisible = {
-  grid: true,
-  ui: true,
-  bg: true
-}
+
 
 
 function drawClip() {
