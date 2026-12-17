@@ -175,10 +175,15 @@ header {
 
 .color_picker {
   display: block;
-  background-color: dodgerblue;
+  outline: 1px solid #aaa;
+  background-color: #000;
   border-radius: 50%;
   width: 25px;
   height: 25px;
+}
+
+.color_picker_input {
+  display: none;
 }
 
 @keyframes fade_light_dark {
