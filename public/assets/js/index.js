@@ -457,12 +457,10 @@ function toggleLayerVisibility(event, layer, toggleElement, toggleIconOn, toggle
     drawFn();
     toggleElement.setAttribute('href',"/icons/icons.svg#icon-toggle_on");
     isLayerVisible[layer] = true;
-    console.log(toggleElement)
   } else {
     clearFn(clearContext, 0, 0, width, height);
     toggleElement.setAttribute('href',"/icons/icons.svg#icon-toggle_off");
     isLayerVisible[layer] = false;
-    console.log(toggleElement)
   }
 }
 
@@ -500,11 +498,6 @@ q("#modalClose").addEventListener("touchstart", () => {
 
 
 
-// drawSquare(gameplayCtx,  (width / 2) - 50, (height / 2) - 50, 100, 100, "blue");
-// drawLine(gameplayCtx, 10, 10, 10, 100, "red");
-
-
-
 function drawClip() {
   drawingCtx.beginPath();
   drawingCtx.strokeWidth = 0;
@@ -513,18 +506,6 @@ function drawClip() {
   // drawingCtx.ellipse(startX, startY, Math.abs(tchX - startX), Math.abs(tchY - startY), 0, 0, Math.PI * 2, false);
   drawingCtx.clip();
 }
-
-
-// function drawWelcomeDrawing(ctx, x, y, color) {
-//   ctx.beginPath();
-//   const circle = new Path2D();
-//   circle.arc(x, y, 70, 0, Math.PI * 2);
-//   ctx.fillStyle = color;
-//   ctx.fill(circle);
-//   console.log(ctx.isPointInPath(circle, x, y));
-// }
-
-// drawWelcomeDrawing(drawingCtx, 100, 100, "red");
 
 function handleStart(event) {
     is1stTouch = true;
